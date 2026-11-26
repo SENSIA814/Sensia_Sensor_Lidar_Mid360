@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">MID360 · Python LiDAR Driver</title>
+  <desc id="desc">在 S600 采集点云，通过 SSH 在 PC 观察，或由独立 ROS 2 节点发布给算法。底层使用 Python 标准库。</desc>
+  <rect width="1200" height="340" rx="20" fill="#0b1220"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans CJK SC,PingFang SC,sans-serif">
+    <text x="56" y="54" font-size="20" letter-spacing="3" fill="#91a6be">SENSIA  /  SENSOR INTERFACES</text>
+    <text x="52" y="153" font-size="92" font-weight="650" fill="#edf5ff">MID360</text>
+    <text x="499" y="148" font-size="42" font-weight="500" fill="#52d5d6">Python LiDAR Driver</text>
+    <text x="56" y="216" font-size="36" fill="#edf5ff">在 S600 采集。让点云进入你的机器人。</text>
+    <path d="M56 251 H1144" stroke="#2c3c50"/>
+    <g font-size="26" fill="#91a6be">
+      <text x="56" y="298">UDP → Python</text>
+      <text x="416" y="298">SSH → PC 点云</text>
+      <text x="828" y="298">ROS 2 → 算法</text>
+    </g>
+  </g>
+</svg>

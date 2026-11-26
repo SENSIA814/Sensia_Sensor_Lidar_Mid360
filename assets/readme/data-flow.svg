@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title desc">
+  <title id="title">一份底层驱动，两种运行入口</title>
+  <desc id="desc">MID360 通过 UDP 进入 S600 Python 驱动。调试时经 SSH 发送到 PC；集成时由 S600 直接发布 ROS 2 Topic。两个采集入口互斥，不能同时占用雷达端口。</desc>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="none" stroke="#52d5d6" stroke-width="1.5"/></marker></defs>
+  <rect width="1200" height="380" rx="20" fill="#0b1220"/>
+  <g font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Noto Sans CJK SC,PingFang SC,sans-serif">
+    <text x="56" y="64" font-size="36" font-weight="600" fill="#edf5ff">一份底层驱动，两种运行入口</text>
+    <g fill="none" stroke="#52d5d6" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M255 205 H390"/>
+      <path d="M665 205 H738 V150 H828"/>
+      <path d="M738 205 V266 H828"/>
+    </g>
+    <rect x="56" y="146" width="200" height="118" rx="12" fill="#15263a"/>
+    <rect x="395" y="140" width="270" height="130" rx="12" fill="#15263a"/>
+    <rect x="834" y="110" width="310" height="82" rx="12" fill="#15263a"/>
+    <rect x="834" y="224" width="310" height="82" rx="12" fill="#15263a"/>
+    <g font-size="34" fill="#edf5ff" font-weight="550">
+      <text x="82" y="205">MID360</text>
+      <text x="425" y="190">Python / S600</text>
+      <text x="864" y="161">PC · 实时观察</text>
+      <text x="864" y="275">ROS 2 · Topic</text>
+    </g>
+    <g font-size="23" fill="#91a6be">
+      <text x="82" y="240">点云 + 内置 IMU</text>
+      <text x="425" y="235">UDP 接收与协议解析</text>
+      <text x="290" y="188">UDP</text>
+      <text x="751" y="136">SSH</text>
+      <text x="751" y="300">本机</text>
+      <text x="56" y="337">调试与 ROS 采集二选一，端口独占；同一 ROS 节点可被多个算法订阅。</text>
+    </g>
+  </g>
+</svg>

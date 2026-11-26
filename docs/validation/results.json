@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "hardware": "MID360 + S600",
+  "firmware": "13.18.2.40",
+  "pc_python": "3.10",
+  "s600_python": "3.12",
+  "s600_ros": "Jazzy",
+  "raw_capture": {
+    "point_count": 2401728,
+    "imu_sample_count": 2402,
+    "sensor_span_s": {
+      "point": 12.00846,
+      "imu": 12.00431541
+    },
+    "counters": {
+      "point_packets": 25018,
+      "point_packets_without_crc": 25018,
+      "invalid_packets": 0,
+      "socket_drops": 0,
+      "counter_discontinuities": 0,
+      "timestamp_reversals": 0,
+      "transport_drops_packets": 0
+    }
+  },
+  "ros_standalone": {
+    "passed": true,
+    "duration_s": 22.011350775999972,
+    "point_messages": 214,
+    "imu_messages": 4294,
+    "cloud_hz": 9.96813939296371,
+    "imu_hz": 200.00707716633218,
+    "point_width_min": 11866,
+    "point_width_max": 12304,
+    "cloud_max_gap_ms": 100.32,
+    "imu_max_gap_ms": 6.00627,
+    "exclusive_socket": true,
+    "driver_exit_code": 0
+  },
+  "ros_launch": {
+    "passed": true,
+    "duration_s": 12.004027019999967,
+    "point_messages": 110,
+    "imu_messages": 2218,
+    "cloud_hz": 9.9680109154292,
+    "imu_hz": 200.01573980423893,
+    "point_width_min": 11842,
+    "point_width_max": 12260,
+    "cloud_max_gap_ms": 100.42,
+    "imu_max_gap_ms": 5.99789,
+    "exclusive_socket": true,
+    "driver_exit_code": 0
+  },
+  "gui": {
+    "pause_keeps_acquisition_running": true,
+    "graceful_disconnect": true,
+    "reconnected": true
+  },
+  "unit_tests": {
+    "pc_baseline_passed": 26,
+    "s600_baseline_passed": 26,
+    "publication_pc_passed": 26
+  },
+  "scope_note": "Anonymized summary of development hardware checks; no full logs or device identity published. Zero-CRC points are unverified at the application CRC layer."
+}
